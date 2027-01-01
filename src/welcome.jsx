@@ -1,7 +1,8 @@
 import './index.css';
+import { Link } from 'react-router';
 
 
-function Welcome({onNext}){
+function Welcome(){
 
     return (
         <>
@@ -11,7 +12,8 @@ function Welcome({onNext}){
             </div>
 
             <div className='start-button'>
-                <button onClick={() => {onNext("QuestionCard")}}>Start</button>    
+                <button><Link to= '/question-card'>Start</Link></button>
+                    
             </div>
         </>
     );
